@@ -1,0 +1,6 @@
+{
+  "name": "M V Passport Services — Secunderabad",
+  "description": "Trusted passport application assistance, Tatkaal & renewal filing, document checklists, and consultation opposite Sai Baba Temple, Secunderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
